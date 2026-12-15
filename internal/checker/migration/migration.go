@@ -7,7 +7,7 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"parity/internal/engine"
+	"github.com/santhoshsharrma/parity/internal/engine"
 )
 
 type Checker struct{}

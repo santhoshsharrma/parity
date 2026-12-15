@@ -1,4 +1,4 @@
-module parity
+module github.com/santhoshsharrma/parity
 
 go 1.27.5
 

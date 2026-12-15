@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"parity/internal/engine"
+	"github.com/santhoshsharrma/parity/internal/engine"
 )
 
 func TestChecker_DetectAndSafeFix(t *testing.T) {

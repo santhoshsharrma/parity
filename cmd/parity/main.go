@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"parity/internal/cli"
+	"github.com/santhoshsharrma/parity/internal/cli"
 )
 
 func main() {

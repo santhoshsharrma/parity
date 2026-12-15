@@ -87,5 +87,9 @@
     "@types/vscode": "^1.85.0",
     "typescript": "^5.4.0"
   },
-  "publisher": "local"
+  "publisher": "santhoshsharrma",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/santhoshsharrma/parity.git"
+  }
 }

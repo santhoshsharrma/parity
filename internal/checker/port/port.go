@@ -10,7 +10,7 @@ import (
 	"strconv"
 	"strings"
 
-	"parity/internal/engine"
+	"github.com/santhoshsharrma/parity/internal/engine"
 )
 
 type Checker struct{}

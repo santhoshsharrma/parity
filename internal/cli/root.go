@@ -9,12 +9,12 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"parity/internal/checker/docker"
-	"parity/internal/checker/env"
-	"parity/internal/checker/migration"
-	"parity/internal/checker/port"
-	"parity/internal/engine"
-	"parity/internal/output"
+	"github.com/santhoshsharrma/parity/internal/checker/docker"
+	"github.com/santhoshsharrma/parity/internal/checker/env"
+	"github.com/santhoshsharrma/parity/internal/checker/migration"
+	"github.com/santhoshsharrma/parity/internal/checker/port"
+	"github.com/santhoshsharrma/parity/internal/engine"
+	"github.com/santhoshsharrma/parity/internal/output"
 )
 
 // Version is overridden at release build time via -ldflags.

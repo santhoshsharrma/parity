@@ -17,7 +17,7 @@ import (
 	"github.com/moby/moby/api/types/container"
 	"github.com/moby/moby/client"
 
-	"parity/internal/engine"
+	"github.com/santhoshsharrma/parity/internal/engine"
 )
 
 type Checker struct{}

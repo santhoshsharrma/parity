@@ -11,7 +11,7 @@ import (
 	"strings"
 	"sync"
 
-	"parity/internal/engine"
+	"github.com/santhoshsharrma/parity/internal/engine"
 )
 
 type Checker struct {
