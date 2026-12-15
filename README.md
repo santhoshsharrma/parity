@@ -13,6 +13,9 @@ Catch the missing `.env` key, the dead container, the port collision, and the un
 
 [Install](#install) · [Quick start](#quick-start) · [What it checks](#what-it-checks) · [VS Code](#vs-code-extension) · [CI usage](#use-it-in-ci) · [Contributing](#contributing)
 
+<br><br>
+<img src="assets/demo.gif" alt="parity demo" width="900">
+
 </div>
 
 ---
