@@ -1,0 +1,91 @@
+{
+  "name": "parity-vscode",
+  "displayName": "Parity",
+  "description": "Local-first pre-flight check for .env, Docker Compose, ports, and SQL migrations",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Other"
+  ],
+  "activationEvents": [
+    "workspaceContains:**/.env*",
+    "workspaceContains:**/*compose*.y*ml",
+    "workspaceContains:**/migrations/*.sql"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "views": {
+      "explorer": [
+        {
+          "id": "parityIssues",
+          "name": "Parity"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "parity.refresh",
+        "title": "Parity: Check Now",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "parity.fixAll",
+        "title": "Parity: Fix All",
+        "icon": "$(wrench)"
+      },
+      {
+        "command": "parity.fixIssue",
+        "title": "Fix Issue",
+        "icon": "$(tools)"
+      },
+      {
+        "command": "parity.openFile",
+        "title": "Open Related File"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "parity.refresh",
+          "when": "view == parityIssues",
+          "group": "navigation@1"
+        },
+        {
+          "command": "parity.fixAll",
+          "when": "view == parityIssues",
+          "group": "navigation@2"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "parity.fixIssue",
+          "when": "view == parityIssues && viewItem == fixableIssue",
+          "group": "inline"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Parity",
+      "properties": {
+        "parity.binaryPath": {
+          "type": "string",
+          "default": "parity",
+          "description": "Path to the compiled parity CLI binary."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.0"
+  },
+  "publisher": "local"
+}
