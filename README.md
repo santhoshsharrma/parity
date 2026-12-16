@@ -7,7 +7,7 @@ Catch the missing `.env` key, the dead container, the port collision, and the un
 
 [![CI](https://github.com/santhoshsharrma/parity/actions/workflows/ci.yml/badge.svg)](https://github.com/santhoshsharrma/parity/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/santhoshsharrma/parity)](https://github.com/santhoshsharrma/parity/releases)
-[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/santhoshsharrma.parity-vscode?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=santhoshsharrma.parity-vscode)
+[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Marketplace-007ACC)](https://marketplace.visualstudio.com/items?itemName=santhoshsharrma.parity-vscode)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Go](https://img.shields.io/badge/built%20with-Go-00ADD8?logo=go&logoColor=white)
 ![Platforms](https://img.shields.io/badge/platforms-linux%20%7C%20macOS%20%7C%20windows-lightgrey)
