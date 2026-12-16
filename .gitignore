@@ -7,3 +7,4 @@
 /vscode-parity/node_modules/
 /vscode-parity/out/
 /vscode-parity/*.vsix
+*.vsix

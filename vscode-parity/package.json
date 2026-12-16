@@ -2,7 +2,7 @@
   "name": "parity-vscode",
   "displayName": "Parity",
   "description": "Local-first pre-flight check for .env, Docker Compose, ports, and SQL migrations",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "engines": {
     "vscode": "^1.85.0"
   },
@@ -91,5 +91,20 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/santhoshsharrma/parity.git"
-  }
+  },
+  "homepage": "https://github.com/santhoshsharrma/parity#readme",
+  "bugs": {
+    "url": "https://github.com/santhoshsharrma/parity/issues"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "docker",
+    "docker-compose",
+    "postgres",
+    "migrations",
+    "linter",
+    "pre-flight"
+  ],
+  "icon": "icon.png"
 }
